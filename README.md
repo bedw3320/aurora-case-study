@@ -42,9 +42,8 @@ Highlights:
 - **Postman collection** built and validated against Ramp's sandbox API
 - **FigJam diagrams** generated via Figma MCP (current→future state, integration architecture)
 
-## Key Artifacts (Not in This Repo)
+## Key Artifacts
 
-The following assets are submitted separately:
-- Google Slides presentation deck (15 slides)
-- FigJam: Aurora P2P Current State vs Future State diagram
-- FigJam: Integration Architecture — Ramp API to Aurora ERP
+- [Presentation Deck](https://docs.google.com/presentation/d/1Mcqn1G0ZlsSZjd9CuiHlXH4usWiw-IEmPLgjCgTIuDw/edit?usp=sharing) — 15 slides, Google Slides
+- [Aurora P2P: Current State vs Future State](https://www.figma.com/board/ve3UmVmmt4UuadlQkrH9WX/Aurora-P2P--Current-State-vs-Future-State) — FigJam
+- [Integration Architecture: Ramp API to Aurora ERP](https://www.figma.com/board/vUdgDH31sQhYJVpWToebcv/Integration-Architecture--Ramp-API-to-Aurora-ERP) — FigJam
