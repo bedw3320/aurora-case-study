@@ -1,6 +1,6 @@
 # Aurora Industrial Systems — Ramp Case Study
 
-Case study preparation for a Ramp Solutions Consultant (Mid-Market) interview. Aurora Industrial Systems is a 260-employee industrial technology company looking to modernize their Procure-to-Pay workflow.
+Case study preparation for a Ramp Solutions Consultant interview. Aurora Industrial Systems is a 260-employee industrial technology company looking to modernize their Procure-to-Pay workflow.
 
 This repository documents the research, solution design, technical validation, and AI-assisted methodology used to prepare a 45-minute working session.
 
