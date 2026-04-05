@@ -1,0 +1,7 @@
+$kind: http-request
+name: purchase orders
+url: "{{environment-url}}/developer/v1/reimbursements?sync_ready=true"
+method: GET
+queryParams:
+  sync_ready: "true"
+order: 1765749438504

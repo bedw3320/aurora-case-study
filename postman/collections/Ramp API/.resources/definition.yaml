@@ -1,0 +1,10 @@
+$kind: collection
+name: Ramp API
+auth:
+  - id: 2965cf04-6ee7-4940-83e1-0f29524681a2
+    type: bearer
+    name: Bearer Token
+    credentials:
+      token: "{{auth_token}}"
+    rules:
+      url: https://demo-api.ramp.com/*

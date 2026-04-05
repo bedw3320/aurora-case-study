@@ -1,0 +1,12 @@
+$kind: http-request
+name: vendors
+description: vendors list
+url: "{{environment-url}}/developer/v1/vendors"
+method: GET
+headers:
+  Accept: application/json
+auth:
+  credentials:
+    id: 2965cf04-6ee7-4940-83e1-0f29524681a2
+  type: inherit
+order: 4496030647525118

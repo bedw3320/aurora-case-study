@@ -1,0 +1,5 @@
+$kind: http-request
+name: accounts
+url: "{{environment-url}}/developer/v1/accounting/accounts"
+method: GET
+order: 1759157580357

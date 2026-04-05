@@ -1,0 +1,5 @@
+$kind: http-request
+name: webhooks
+url: "{{environment-url}}/developer/v1/webhooks"
+method: GET
+order: 1775330940637

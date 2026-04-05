@@ -1,0 +1,16 @@
+$kind: http-request
+name: transactions (ready)
+url: "{{environment-url}}/developer/v1/transactions?sync_ready=true"
+method: GET
+headers:
+  - key: Accept
+    value: application/json
+queryParams:
+  - key: sync_ready
+    value: "true"
+auth:
+  credentials:
+    - key: id
+      value: 2965cf04-6ee7-4940-83e1-0f29524681a2
+  type: inherit
+order: 1775328198977

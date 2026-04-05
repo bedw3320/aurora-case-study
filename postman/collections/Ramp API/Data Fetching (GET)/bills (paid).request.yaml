@@ -1,0 +1,13 @@
+$kind: http-request
+name: bills (paid)
+url: "{{environment-url}}/developer/v1/bills?payment_status=PAID"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  payment_status: PAID
+auth:
+  credentials:
+    id: 2965cf04-6ee7-4940-83e1-0f29524681a2
+  type: inherit
+order: 1759461305055

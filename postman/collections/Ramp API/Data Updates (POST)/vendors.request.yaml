@@ -1,0 +1,17 @@
+$kind: http-request
+name: vendors
+url: "{{environment-url}}/developer/v1/accounting/vendors"
+method: POST
+body:
+  type: json
+  content: |2-
+     {
+        "vendors": [
+          {
+            "name": "Maple Leaf Supply Co",
+            "remote_id": "V-CAD-001",
+            "currency_code": "CAD"
+          }
+        ]
+      }
+order: 3020334735079914

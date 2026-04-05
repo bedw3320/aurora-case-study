@@ -1,0 +1,18 @@
+$kind: http-request
+name: accounts
+url: "{{environment-url}}/developer/v1/accounting/accounts"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "accounts": [
+          {
+            "code": "66000",
+            "name": "Industrial Equipment",
+            "classification": "EXPENSE",
+            "is_active": true
+          }
+        ]
+      }
+order: 1775330562308

@@ -1,0 +1,5 @@
+$kind: http-request
+name: connection
+url: "{{environment-url}}/developer/v1/accounting/connection"
+method: GET
+order: 1635303722762

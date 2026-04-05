@@ -1,0 +1,23 @@
+$kind: http-request
+name: (get token)
+url: "{{environment-url}}/developer/v1/token"
+method: POST
+headers:
+  Content-Type: application/x-www-form-urlencoded
+body:
+  type: urlencoded
+  content:
+    grant_type: client_credentials
+    scope: >-
+      accounting:read accounting:write bills:read bills:write business:read
+      cards:read cards:write cashbacks:read departments:read departments:write
+      locations:read locations:write
+        memos:read memos:write merchants:read purchase_orders:read purchase_orders:write receipts:read receipts:write reimbursements:read reimbursements:write spend_programs:read
+        spend_programs:write spend_requests:read spend_requests:write statements:read transactions:read users:read users:write vendors:read vendors:write transfers:read bank_accounts:read
+         custom_records:read custom_records:write
+auth:
+  type: basic
+  credentials:
+    username: "{{CLIENT_ID}}"
+    password: "{{CLIENT_SECRET}}"
+order: 706070153443981
